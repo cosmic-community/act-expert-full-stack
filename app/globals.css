@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0B0C10;
+    color: #C5C6C7;
+  }
+}
+
+@layer components {
+  .neon-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-neon px-5 py-2.5 font-semibold text-ink transition-all duration-200 hover:shadow-neon hover:brightness-110;
+  }
+  .cyber-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-cyber px-5 py-2.5 font-semibold text-white transition-all duration-200 hover:shadow-cyber hover:brightness-110;
+  }
+  .ghost-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-neon/40 px-5 py-2.5 font-semibold text-neon transition-all duration-200 hover:bg-neon/10;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0C10;
+}
+::-webkit-scrollbar-thumb {
+  background: #1F2833;
+  border-radius: 5px;
+}
